@@ -85,7 +85,7 @@
     "name": "Three-Phase Voltage Source Inverter With 120° & 180° Conduction Mode",
     "short-name": "three-phase-conduction",
     "repo": "https://github.com/virtual-labs/exp-three-phase-inverter-itr",
-    "tag": "v1.0.0",
+    "tag": "v1.0.1",
     "deploy": true
   },
   {
